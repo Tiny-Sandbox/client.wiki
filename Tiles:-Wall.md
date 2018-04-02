@@ -1,0 +1,1 @@
+A non-occupiable space that appears black.
