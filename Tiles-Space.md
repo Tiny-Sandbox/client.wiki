@@ -1,0 +1,1 @@
+As the name suggests, this is a space for players to occupy.
